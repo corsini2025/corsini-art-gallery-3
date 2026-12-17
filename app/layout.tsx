@@ -1,4 +1,4 @@
-cexport const metadata = {
+export const metadata = {
   title: 'Corsini Art Gallery',
   description: 'Fond d’écran + test',
 };
